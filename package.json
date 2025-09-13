@@ -1,0 +1,17 @@
+{
+  "name": "api-formula1",
+  "version": "1.0.0",
+  "description": "Lightweight Formula 1 API using Node.js and Fastify",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "fastify": "^4.24.3",
+    "@fastify/cors": "^8.4.0"
+  },
+  "keywords": ["formula1", "api", "fastify", "nodejs"],
+  "author": "",
+  "license": "MIT"
+}
